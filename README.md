@@ -1,8 +1,8 @@
 # Banco de Prompts IA
 
-Organizador de prompts de marketing para estudiantes del **Curso de Creación de Contenido con IA** de [Daniela Tirado Studio](https://danielatirado.com).
+Organizador de prompts de marketing para estudiantes del **Curso de Creación de Contenido con IA** de [Daniela Tirado Studio](https://danielatiradostudio.com).
 
-Trae **56 prompts listos para usar** en 15 categorías. Cada estudiante los busca, los copia, los adapta a su marca y guarda los suyos.
+Trae **107 prompts listos para usar** en 18 categorías. Cada estudiante los busca, los copia, los adapta a su marca y guarda los suyos.
 
 ## Qué incluye
 
@@ -15,13 +15,16 @@ Trae **56 prompts listos para usar** en 15 categorías. Cada estudiante los busc
 | **Copywriting** | Captions, carruseles, copy de venta, testimonios |
 | **Historias** | Secuencias con encuestas, lanzamientos, detrás de cámaras |
 | **Respuestas DM** | Precio, seguimiento, reclamos |
+| **Dropshipping** | Productos ganadores, validación, espiar competencia, rentabilidad, ángulos de venta, UGC, landing de un producto, combos, testeo, contraentrega, atención al cliente |
 | **Email marketing** | Bienvenida, carrito abandonado, asuntos |
 | **WhatsApp** | Difusión y guion de venta por chat |
 | **Lanzamientos** | Plan de lanzamiento y promociones con urgencia |
 | **Branding** | Propuesta de valor, competencia, bio de Instagram |
-| **Web y SEO** | Páginas de producto, blog, landing pages |
+| **Web y SEO** | Palabras clave, landing en HTML, mapa del sitio, sobre nosotros, servicios, FAQ, auditoría, fichas de producto, microtextos, blog, SEO local, schema |
 | **Influencers** | Contacto y brief para creadores |
-| **Imágenes IA** | Fotos de producto, fondos, mockups |
+| **Imágenes IA** | Fotos de producto, modelos con productos reales, flat-lay, edición de fotos, tipografía sobre foto, posts con identidad de marca |
+| **Video IA** | Guiones, storyboard, keyframes, imagen a video, texto a video, avatares UGC, voz en off, subtítulos |
+| **Audio IA** | Música para reels |
 | **Análisis** | Auditoría, voz de marca, reportes para clientes |
 
 ## Cómo se usa
@@ -52,7 +55,7 @@ Se pierden si:
 
 Es un solo archivo `index.html` con HTML, CSS y JavaScript. No usa frameworks, no necesita instalar nada y no requiere un paso de compilación.
 
-- Tipografías: Source Code Pro (títulos) y Poppins (textos), desde Google Fonts.
+- Diseño: sistema de diseño de Daniela Tirado Studio (Source Code Pro y Poppins, paleta morado profundo #422C59, morado #8844A6 y rosa #F2C4E2).
 - Datos: `localStorage` del navegador.
 - Modo claro y oscuro automático.
 - Adaptado para celular.

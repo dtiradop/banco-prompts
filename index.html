@@ -5,24 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Banco de Prompts IA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Source+Code+Pro:wght@400;700&display=swap">
 <style>
 :root{
-  --bg:#F7F3FA;--surface:#FFFFFF;--prompt:#F5EEF8;--ink:#422C59;--muted:#6E5C82;--line:#E2D6EA;
-  --accent:#8844A6;--accent-ink:#FFFFFF;--star:#D46BAE;--band:#422C59;--band-ink:#FFFFFF;--pink:#F2C4E2;
-  --c1:#8844A6;--c2:#5A3E7A;--c3:#C2519B;--c4:#6F58A8;--c5:#9A5FA3;--c6:#422C59;--c7:#B0428A;--c8:#7A6A95;
+  --bg:#FFFFFF;--surface:#FFFFFF;--prompt:#F8F2F9;--ink:#422C59;--muted:#6E5A85;--line:#E4D8EA;
+  --accent:#8844A6;--accent-ink:#FFFFFF;--star:#8844A6;--band:#422C59;--band-ink:#FFFFFF;--pink:#F2C4E2;--marker:#8844A6;
+  --c1:#8844A6;--c2:#422C59;--c3:#8844A6;--c4:#6E5A85;--c5:#8844A6;--c6:#422C59;--c7:#8844A6;--c8:#6E5A85;
   --display:"Source Code Pro",ui-monospace,monospace;--body:"Poppins",system-ui,sans-serif;--mono:"Source Code Pro",ui-monospace,monospace;
+  --r-sm:6px;--r-md:10px;--r-lg:18px;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  color-scheme:dark;--bg:#1C1426;--surface:#271C35;--prompt:#30233F;--ink:#F3EAF8;--muted:#BBA8CC;--line:#3E2F52;--accent:#B98EBF;--accent-ink:#1C1426;--star:#F2C4E2;--band:#2E1F40;--band-ink:#FFFFFF;
-  --c1:#C79BE0;--c2:#B7A2D8;--c3:#F2C4E2;--c4:#A99BE0;--c5:#D9A9DF;--c6:#E0D0F0;--c7:#F0A6D2;--c8:#BDB0D6}}
+  color-scheme:dark;--bg:#422C59;--surface:#4F3A68;--prompt:#3A2650;--ink:#FFFFFF;--muted:#E3D3EC;--line:#6A5585;--accent:#F2C4E2;--accent-ink:#422C59;--star:#F2C4E2;--band:#3A2650;--band-ink:#FFFFFF;--marker:#F2C4E2;
+  --c1:#F2C4E2;--c2:#D9C3F0;--c3:#F7D6EB;--c4:#C9B8EC;--c5:#E7C9EB;--c6:#FFFFFF;--c7:#F2C4E2;--c8:#D8CDE8}}
 :root[data-theme="dark"]{
-  color-scheme:dark;--bg:#1C1426;--surface:#271C35;--prompt:#30233F;--ink:#F3EAF8;--muted:#BBA8CC;--line:#3E2F52;--accent:#B98EBF;--accent-ink:#1C1426;--star:#F2C4E2;--band:#2E1F40;--band-ink:#FFFFFF;
-  --c1:#C79BE0;--c2:#B7A2D8;--c3:#F2C4E2;--c4:#A99BE0;--c5:#D9A9DF;--c6:#E0D0F0;--c7:#F0A6D2;--c8:#BDB0D6}
+  color-scheme:dark;--bg:#422C59;--surface:#4F3A68;--prompt:#3A2650;--ink:#FFFFFF;--muted:#E3D3EC;--line:#6A5585;--accent:#F2C4E2;--accent-ink:#422C59;--star:#F2C4E2;--band:#3A2650;--band-ink:#FFFFFF;--marker:#F2C4E2;
+  --c1:#F2C4E2;--c2:#D9C3F0;--c3:#F7D6EB;--c4:#C9B8EC;--c5:#E7C9EB;--c6:#FFFFFF;--c7:#F2C4E2;--c8:#D8CDE8}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;padding:24px 16px 48px}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-weight:500;letter-spacing:-.025em;font-size:15px;line-height:1.55;padding:24px 16px 48px}
 .wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;background:var(--band);color:var(--band-ink);border-radius:16px;padding:22px 24px;position:relative;overflow:hidden}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;background:var(--band);color:var(--band-ink);border-radius:var(--r-lg);padding:28px 28px;position:relative;overflow:hidden}
 header::after{content:"</>  { }  #  @  ;  </>  { }  #";position:absolute;right:-10px;bottom:-14px;font-family:var(--mono);font-size:64px;font-weight:700;color:#8844A6;opacity:.35;white-space:nowrap;pointer-events:none}
 header>*{position:relative;z-index:1}
 .logo{display:flex;flex-direction:column;line-height:.9}
@@ -32,14 +33,15 @@ header>*{position:relative;z-index:1}
 .logo .dot svg{width:.36em;height:.36em}
 .brandrow{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .htext .tag-b{font-family:var(--mono);color:#F2C4E2;font-weight:700;font-size:14px}
-h1{font-family:var(--display);font-weight:700;font-size:clamp(24px,4vw,34px);line-height:1.05;margin:2px 0 0;letter-spacing:-.025em;text-wrap:balance}
+h1 b{font-weight:700}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(24px,4vw,34px);line-height:1.05;margin:2px 0 0;letter-spacing:-.025em;text-wrap:balance}
 .sub{color:#E6D8EF;font-size:13.5px;margin:6px 0 0;max-width:60ch}
 .count{font-family:var(--mono);font-size:13px;font-weight:600;background:#F2C4E2;color:#422C59;border-radius:999px;padding:5px 14px}
 .toolbar{display:flex;flex-wrap:wrap;gap:10px}
 input,select,textarea,button{font:inherit;color:inherit}
 #q{flex:1 1 260px;min-width:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
 select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
-.btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 14px;cursor:pointer;font-size:14px;font-weight:500}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:var(--r-md);padding:9px 14px;cursor:pointer;font-size:14px;font-weight:700;letter-spacing:-.025em}
 .btn:hover{border-color:var(--ink)}
 .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
 .btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -47,13 +49,14 @@ select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;backgro
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--cat)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);transition:box-shadow .2s;padding:16px;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--cat)}
 .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cat{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--cat);font-weight:500}
-.card h3{font-family:var(--body);font-weight:600;letter-spacing:-.01em;font-size:18px;line-height:1.2;margin:4px 0 0}
+.card:hover{box-shadow:0 8px 24px rgba(66,44,89,.12)}
+.card h3{font-family:var(--body);font-weight:700;letter-spacing:-.01em;font-size:18px;line-height:1.2;margin:4px 0 0}
 .star{background:none;border:0;cursor:pointer;font-size:20px;line-height:1;color:var(--line);padding:2px}
 .star.fav{color:var(--star)}
-.ptext{font-family:var(--mono);font-size:12.5px;background:var(--prompt);border-radius:8px;padding:10px 12px;margin:0;white-space:pre-wrap;max-height:9.5em;overflow:auto;flex:1}
+.ptext{font-family:var(--mono);font-size:12.5px;letter-spacing:0;background:var(--prompt);border-radius:var(--r-sm);padding:10px 12px;margin:0;white-space:pre-wrap;max-height:9.5em;overflow:auto;flex:1}
 mark{background:color-mix(in srgb,var(--accent) 25%,transparent);color:inherit}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted)}
@@ -81,8 +84,8 @@ dialog h2{font-family:var(--display);margin:0;font-size:22px}
     <div class="brandrow">
       <div class="logo" aria-label="daniela tirado"><span class="d">daniela</span><span class="t">tirad<span class="dot"><svg viewBox="0 0 10 14"><path d="M1 1v10l2.6-2.4 1.8 4 1.6-.8-1.8-3.8H9z" fill="#422C59"/></svg></span></span></div>
       <div class="htext">
-        <span class="tag-b">[ curso de contenido con IA ]</span>
-        <h1>Banco de Prompts</h1>
+        <span class="tag-b">[01] curso de contenido con IA</span>
+        <h1>banco de <b>prompts</b></h1>
         <p class="sub">Reemplaza lo que está entre [CORCHETES] con los datos de tu marca.</p>
       </div>
     </div>
@@ -92,7 +95,7 @@ dialog h2{font-family:var(--display);margin:0;font-size:22px}
   <div class="toolbar">
     <input id="q" type="search" placeholder="Buscar por título, texto o etiqueta…" aria-label="Buscar">
     <select id="cat" aria-label="Categoría"></select>
-    <button class="btn primary" id="new">+ Nuevo prompt</button>
+    <button class="btn primary" id="new">Crear prompt →</button>
   </div>
   <div class="chips">
     <button class="btn sm" id="favs">★ Solo favoritos</button>
@@ -191,6 +194,23 @@ const SEED=[
 ["Pauta","Plan de testeo A/B","Arma un plan de testeo de 4 semanas para las campañas de [MARCA] con presupuesto de [PRESUPUESTO]. Qué variable probar cada semana (creativo, copy, público, oferta), cómo medir el ganador, cuánto presupuesto asignar y cuándo escalar.","testeo, a/b"],
 ["Pauta","Escalar una campaña ganadora","Tengo un anuncio con costo por resultado de [X] y ROAS de [X] durante [DÍAS] días con [PRESUPUESTO] diario. Explícame cómo escalarlo sin romper el rendimiento: escalado vertical vs. horizontal, porcentajes de aumento, cada cuánto y señales de alerta para frenar.","escalar, presupuesto"],
 ["Pauta","Oferta irresistible","Ayúdame a construir una oferta para anunciar [PRODUCTO] a [PRECIO]. Propón 5 formas de aumentar el valor percibido sin bajar el precio: bonos, garantías, urgencia real, empaquetado o envío. Luego escribe la oferta final en 2 líneas para usarla en el anuncio.","oferta, conversión"],
+["Dropshipping","Criterios de producto ganador","Actúa como experto en dropshipping en [PAÍS]. Explícame los criterios para reconocer un producto ganador y conviértelos en una lista de verificación con puntaje del 1 al 5: resuelve un problema o genera deseo, efecto \"wow\" en video, margen mínimo de [3x] sobre el costo, no se consigue fácil en tiendas físicas, precio de venta entre [RANGO], fácil de enviar (liviano, no frágil), poca devolución y potencial de contenido. Dame la tabla lista para usar.","productos ganadores, criterios"],
+["Dropshipping","Ideas de productos por nicho","Actúa como investigador de productos para dropshipping en [PAÍS]. Mi nicho de interés es [NICHO: hogar, mascotas, belleza, fitness, bebés, cocina, tecnología, autos].\nDame 15 ideas de productos con potencial. Para cada uno: qué problema resuelve, a quién se lo venderías, rango de costo en proveedor, precio de venta sugerido, por qué funcionaría en video y nivel de competencia estimado (bajo/medio/alto). Ordénalos del más prometedor al menos.","productos ganadores, nicho, investigación"],
+["Dropshipping","Evaluar un producto antes de testearlo","Evalúa este producto para dropshipping en [PAÍS]: [NOMBRE Y DESCRIPCIÓN DEL PRODUCTO]. Costo en proveedor: [COSTO]. Envío: [COSTO ENVÍO]. Precio que pienso cobrar: [PRECIO].\nCalifícalo del 1 al 10 en: demanda, margen, efecto wow, saturación, facilidad de envío, riesgo de devoluciones y potencial de anuncios. Dime los riesgos, el tipo de cliente que lo compraría y tu veredicto final: testear, ajustar o descartar.","productos ganadores, validación"],
+["Dropshipping","Espiar anuncios de la competencia","Actúa como analista de anuncios. Te comparto [CAPTURAS / TEXTO / ENLACES] de anuncios de la competencia para [PRODUCTO], sacados de la Biblioteca de anuncios de Meta o de TikTok Creative Center.\nAnaliza: hook de los primeros 3 segundos, ángulo de venta, oferta, formato del video, prueba social, CTA y cuánto tiempo llevan activos (señal de que venden). Dime qué funciona, qué está saturado y 3 formas de diferenciarme.","competencia, anuncios, investigación"],
+["Dropshipping","Calculadora de precio y rentabilidad","Ayúdame a calcular la rentabilidad de [PRODUCTO] para vender en [PAÍS].\nCosto del producto: [COSTO]. Envío: [ENVÍO]. Comisión de plataforma/pasarela: [%]. Costo de devoluciones estimado: [%]. Costo por compra en pauta (CPA) estimado: [CPA]. Precio de venta: [PRECIO].\nCalcula: utilidad por unidad, margen, ROAS de equilibrio, CPA máximo que puedo pagar sin perder y precio sugerido si los números no dan. Muéstralo en tabla y explícalo en lenguaje sencillo.","precio, margen, roas"],
+["Dropshipping","10 ángulos de venta para un producto","Actúa como copywriter de respuesta directa. Producto: [PRODUCTO]. Cliente ideal: [CLIENTE]. País: [PAÍS].\nDame 10 ángulos de venta distintos: dolor, deseo, ahorro de tiempo, ahorro de dinero, regalo, comparación con la alternativa, miedo a perderse algo, estatus, curiosidad y prueba social. Para cada ángulo: la idea central, un hook de anuncio y el tipo de video que lo muestra mejor.","ángulos de venta, copy"],
+["Dropshipping","Avatares de cliente para un producto","Para [PRODUCTO], identifica 4 tipos de cliente distintos que podrían comprarlo en [PAÍS]. Para cada uno: quién es, en qué momento de su día lo necesita, qué le duele, qué desea, qué objeción tiene para comprar online y qué mensaje lo convence. Termina recomendando con cuál avatar empezar a testear y por qué.","cliente ideal, avatar"],
+["Dropshipping","Guiones de anuncio UGC para testear","Escribe 3 guiones de video UGC de 15–25 segundos para [PRODUCTO], cada uno con un ángulo diferente: [ÁNGULO 1], [ÁNGULO 2], [ÁNGULO 3].\nEstructura: hook en los primeros 2 segundos, problema, demostración del producto, resultado y CTA con oferta ([OFERTA]). Indica qué se ve, qué se dice y el texto en pantalla. Lenguaje natural de [PAÍS], que no suene a anuncio.","ugc, anuncios, video"],
+["Dropshipping","Hooks para anuncios de dropshipping","Dame 20 hooks (primeras frases o primeros 2 segundos de video) para anunciar [PRODUCTO] a [CLIENTE] en [PAÍS]. Mezcla: pregunta, problema visible, resultado sorprendente, \"no sabía que existía\", comparación, reacción y POV. Indica al lado de cada uno qué se ve en pantalla.","hooks, anuncios"],
+["Dropshipping","Landing de un solo producto","Escribe el texto completo de una landing de un solo producto para [PRODUCTO] en [Shopify/Dropi/tienda propia], para vender en [PAÍS] con [PAGO CONTRAENTREGA / PAGO EN LÍNEA].\nSecciones: titular con beneficio, subtítulo, 3 beneficios con íconos, cómo funciona en 3 pasos, antes/después, testimonios (deja espacios para reales), comparación con alternativas, oferta con precio tachado y combos (1, 2 y 3 unidades), garantía, envío y tiempos, preguntas frecuentes y botón de compra repetido. Tono [TONO].","landing, producto, conversión"],
+["Dropshipping","Oferta y combos que suben el ticket","Para [PRODUCTO] con costo [COSTO] y precio [PRECIO], diséñame 3 ofertas para subir el ticket promedio sin perder margen: combos por cantidad (2x, 3x), producto complementario (bundle), regalo o envío gratis desde cierto monto. Para cada una: precio, margen resultante y cómo presentarla en la landing y el anuncio.","oferta, upsell, ticket promedio"],
+["Dropshipping","Descripción de producto para tienda","Escribe la descripción de [PRODUCTO] para mi tienda de dropshipping. Datos del proveedor: [PEGAR DESCRIPCIÓN DEL PROVEEDOR].\nReescríbela para que venda: título claro con beneficio, 4 viñetas de beneficios (no características), un párrafo corto que muestre el uso real, especificaciones limpias, qué incluye la caja, envío y garantía. Elimina textos raros de traducción automática.","descripción, ficha de producto"],
+["Dropshipping","Plan de testeo de productos con pauta","Tengo [PRESUPUESTO] para testear productos en [Meta Ads/TikTok Ads] en [PAÍS]. Diséñame un plan de testeo: cuántos productos testear a la vez, cuántos creativos por producto, presupuesto diario por anuncio, cuántos días esperar, qué métricas mirar (CTR, CPC, costo por compra, ROAS) y los criterios exactos para matar, mantener o escalar cada producto.","testeo, pauta, escalar"],
+["Dropshipping","Respuestas para confirmar pedidos contraentrega","Escribe los mensajes de WhatsApp para confirmar pedidos contraentrega de [TIENDA] en [PAÍS]: mensaje de confirmación de pedido, recordatorio el día del envío, mensaje cuando la persona no responde, aviso de que el pedido va en camino con la guía y mensaje para recuperar un pedido rechazado. Tono amable y claro, para reducir devoluciones.","contraentrega, whatsapp, devoluciones"],
+["Dropshipping","Atención al cliente y reclamos","Escribe plantillas de respuesta para la tienda de dropshipping [TIENDA]: ¿dónde está mi pedido?, el producto llegó dañado, no es lo que esperaba, quiero devolverlo, el envío se demoró y pregunta antes de comprar. Respuestas empáticas, cortas y que protejan la reputación de la tienda.","servicio al cliente, reclamos"],
+["Dropshipping","Nombre y marca para mi tienda","Quiero crear una tienda de dropshipping de [NICHO] en [PAÍS], dirigida a [CLIENTE]. Dame 15 nombres de marca cortos, fáciles de recordar y con dominio probablemente disponible. Para los 3 mejores: concepto, tono de comunicación, paleta de colores sugerida y una frase de marca. Que no parezca una tienda genérica.","marca, nombre, branding"],
+["Dropshipping","Análisis de resultados semanales","Estos son los resultados de mi tienda esta semana: ventas [N], ingresos [X], gasto en pauta [X], CPA [X], ROAS [X], tasa de confirmación contraentrega [%], tasa de devolución [%], productos activos [LISTA].\nAnaliza la rentabilidad real (después de devoluciones y envíos), qué producto mantener o cortar, dónde se está yendo la plata y 3 acciones para la próxima semana.","análisis, métricas, rentabilidad"],
 ["Email marketing","Secuencia de bienvenida","Escribe una secuencia de 4 correos de bienvenida para nuevos suscriptores de [MARCA]: 1) bienvenida y regalo, 2) historia de la marca, 3) producto más vendido con prueba social, 4) oferta con fecha límite. Incluye asunto, preheader y cuerpo corto para cada uno.","email, secuencia"],
 ["Email marketing","Carrito abandonado","Escribe 3 correos de carrito abandonado para [TIENDA]: a la hora, a las 24 horas y a las 72 horas. Tono amable, sin presión, con un incentivo solo en el último. Incluye asuntos que den ganas de abrir.","email, ecommerce"],
 ["Email marketing","Asuntos que se abren","Dame 15 líneas de asunto para un correo de [MARCA] sobre [TEMA/PROMOCIÓN]. Mezcla curiosidad, beneficio, urgencia y personalización. Máximo 45 caracteres cada una y sin palabras que caigan en spam.","email, asuntos"],
@@ -221,7 +241,7 @@ const SEED=[
 ["Análisis","Reporte mensual para cliente","Con estos datos del mes de [MARCA]: [PEGAR MÉTRICAS DE REDES Y PAUTA], arma un reporte claro para el cliente: resumen en 3 líneas, logros, qué no funcionó, aprendizajes y plan para el próximo mes. Lenguaje sencillo, sin tecnicismos.","reporte, clientes"],
 ["Análisis","Voz de marca","Lee estos 3 textos de mi marca: \"[PEGAR TEXTOS]\". Describe mi tono de voz en 5 rasgos, palabras que sí uso, palabras que evito, y reescribe este texto con esa voz: \"[TEXTO NUEVO]\".","voz de marca, estilo"]
 ];
-const CATCOL={"Hooks":"--c1","Estrategia":"--c2","Reels / Guiones":"--c3","Copywriting":"--c4","Historias":"--c5","Respuestas DM":"--c6","Imágenes IA":"--c7","Video IA":"--c3","Audio IA":"--c5","Análisis":"--c8","Pauta":"--c3","Email marketing":"--c5","WhatsApp":"--c2","Lanzamientos":"--c1","Branding":"--c4","Web y SEO":"--c6","Influencers":"--c7"};
+const CATCOL={"Hooks":"--c1","Estrategia":"--c2","Reels / Guiones":"--c3","Copywriting":"--c4","Historias":"--c5","Respuestas DM":"--c6","Imágenes IA":"--c7","Video IA":"--c3","Audio IA":"--c5","Análisis":"--c8","Pauta":"--c3","Dropshipping":"--c2","Email marketing":"--c5","WhatsApp":"--c2","Lanzamientos":"--c1","Branding":"--c4","Web y SEO":"--c6","Influencers":"--c7"};
 const extra=["--c1","--c2","--c3","--c4","--c5","--c6","--c7","--c8"];
 const KEY="banco-prompts-v1";
 const seed=()=>SEED.map((s,i)=>({id:"s"+i,cat:s[0],title:s[1],text:s[2],tags:s[3].split(",").map(t=>t.trim()),fav:false}));
