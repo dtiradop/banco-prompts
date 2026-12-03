@@ -2,20 +2,21 @@
 
 Organizador de prompts de marketing para estudiantes del **Curso de Creación de Contenido con IA** de [Daniela Tirado Studio](https://danielatiradostudio.com).
 
-Trae **107 prompts listos para usar** en 18 categorías. Cada estudiante los busca, los copia, los adapta a su marca y guarda los suyos.
+Trae **121 prompts listos para usar** en 19 categorías. Cada estudiante los busca, los copia, los adapta a su marca y guarda los suyos.
 
 ## Qué incluye
 
 | Categoría | Para qué sirve |
 |---|---|
+| **Público y estrategia** | Guía de la clase 4 en orden (P0 a P13): ficha de marca, diagnóstico de redes, insights, competencia, segmentos, buyer personas, recorrido de compra, objetivo SMART, propuesta de valor, canales, voz de marca y documento final |
 | **Pauta** | Meta Ads, TikTok Ads, Google Ads, ángulos de venta, UGC, segmentación, retargeting, métricas, testeo y escalado |
+| **Dropshipping** | Productos ganadores, validación, espiar competencia, rentabilidad, ángulos de venta, UGC, landing de un producto, combos, testeo, contraentrega, atención al cliente |
 | **Hooks** | Primeras frases que detienen el scroll |
 | **Estrategia** | Pilares, calendario, fechas comerciales, buyer persona |
 | **Reels / Guiones** | Guiones de video corto por formato |
 | **Copywriting** | Captions, carruseles, copy de venta, testimonios |
 | **Historias** | Secuencias con encuestas, lanzamientos, detrás de cámaras |
 | **Respuestas DM** | Precio, seguimiento, reclamos |
-| **Dropshipping** | Productos ganadores, validación, espiar competencia, rentabilidad, ángulos de venta, UGC, landing de un producto, combos, testeo, contraentrega, atención al cliente |
 | **Email marketing** | Bienvenida, carrito abandonado, asuntos |
 | **WhatsApp** | Difusión y guion de venta por chat |
 | **Lanzamientos** | Plan de lanzamiento y promociones con urgencia |
