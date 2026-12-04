@@ -2,13 +2,14 @@
 
 Organizador de prompts de marketing para estudiantes del **Curso de Creación de Contenido con IA** de [Daniela Tirado Studio](https://danielatiradostudio.com).
 
-Trae **121 prompts listos para usar** en 19 categorías. Cada estudiante los busca, los copia, los adapta a su marca y guarda los suyos.
+Trae **135 prompts listos para usar** en 20 categorías. Cada estudiante los busca, los copia, los adapta a su marca y guarda los suyos.
 
 ## Qué incluye
 
 | Categoría | Para qué sirve |
 |---|---|
 | **Público y estrategia** | Guía de la clase 4 en orden (P0 a P13): ficha de marca, diagnóstico de redes, insights, competencia, segmentos, buyer personas, recorrido de compra, objetivo SMART, propuesta de valor, canales, voz de marca y documento final |
+| **Contenido y medición** | Guía de la clase 5 en orden (P0 a P13): pilares, banco de 30 ideas, calendario de 4 semanas, hooks, carrusel, guion de reel, historias, KPI, análisis de publicaciones (manual o con Windsor.ai), informe mensual y pauta en Meta Ads |
 | **Pauta** | Meta Ads, TikTok Ads, Google Ads, ángulos de venta, UGC, segmentación, retargeting, métricas, testeo y escalado |
 | **Dropshipping** | Productos ganadores, validación, espiar competencia, rentabilidad, ángulos de venta, UGC, landing de un producto, combos, testeo, contraentrega, atención al cliente |
 | **Hooks** | Primeras frases que detienen el scroll |
